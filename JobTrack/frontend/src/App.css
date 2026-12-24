@@ -1,0 +1,324 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f6fb;
+  color: #202b3c;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  border-radius: 7px;
+  padding: 11px 18px;
+  background: #3157d5;
+  color: white;
+}
+
+button:hover {
+  opacity: 0.88;
+}
+
+.auth-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  background: linear-gradient(135deg, #e7edff, #f5f7ff);
+}
+
+.auth-card {
+  background: white;
+  padding: 35px;
+  border-radius: 15px;
+  width: 100%;
+  max-width: 420px;
+  box-shadow: 0 8px 30px #00000012;
+}
+
+.auth-card h1 {
+  color: #3157d5;
+  margin-bottom: 8px;
+}
+
+.auth-card h2 {
+  margin: 25px 0 15px;
+}
+
+.auth-card p {
+  color: #718096;
+  margin-bottom: 15px;
+}
+
+.auth-card input {
+  width: 100%;
+  margin-bottom: 15px;
+}
+
+.auth-card button {
+  width: 100%;
+  margin: 10px 0;
+}
+
+input,
+select {
+  padding: 12px;
+  border: 1px solid #dce1ea;
+  border-radius: 7px;
+  background: white;
+  width: 100%;
+  outline: none;
+}
+
+input:focus,
+select:focus {
+  border-color: #3157d5;
+}
+
+.link {
+  color: #3157d5;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.dashboard {
+  min-height: 100vh;
+}
+
+.navbar {
+  background: white;
+  padding: 18px 5%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 8px #0000000a;
+}
+
+.navbar h1 {
+  color: #3157d5;
+}
+
+.nav-user {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.logout-btn {
+  background: #dc4655;
+}
+
+.container {
+  max-width: 1250px;
+  margin: 35px auto;
+  padding: 0 20px;
+}
+
+.page-heading {
+  margin-bottom: 25px;
+}
+
+.page-heading h2 {
+  font-size: 27px;
+  margin-bottom: 7px;
+}
+
+.page-heading p {
+  color: #718096;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 16px;
+  margin-bottom: 25px;
+}
+
+.stat-card {
+  background: white;
+  padding: 22px;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px #00000008;
+}
+
+.stat-card p {
+  color: #718096;
+  font-size: 14px;
+}
+
+.stat-card h2 {
+  font-size: 30px;
+  color: #3157d5;
+  margin-top: 12px;
+}
+
+.panel {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  margin-bottom: 25px;
+  box-shadow: 0 3px 12px #00000008;
+}
+
+.panel h2 {
+  margin-bottom: 22px;
+  font-size: 20px;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+}
+
+.form-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.cancel-btn {
+  background: #718096;
+}
+
+.filters {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.filters input {
+  flex: 1;
+}
+
+.filters select {
+  max-width: 200px;
+}
+
+.table-wrapper {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 850px;
+}
+
+th,
+td {
+  text-align: left;
+  padding: 15px 12px;
+  border-bottom: 1px solid #edf0f5;
+  font-size: 14px;
+}
+
+th {
+  background: #f7f8fc;
+}
+
+.status {
+  display: inline-block;
+  padding: 6px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  background: #e9edf7;
+}
+
+.status.applied {
+  color: #3157d5;
+  background: #e8edff;
+}
+
+.status.shortlisted {
+  color: #946000;
+  background: #fff3d5;
+}
+
+.status.interview {
+  color: #7442be;
+  background: #f1e9ff;
+}
+
+.status.selected {
+  color: #167b47;
+  background: #e1f6e9;
+}
+
+.status.rejected {
+  color: #c33143;
+  background: #ffe8eb;
+}
+
+.edit-btn {
+  background: #e6a23c;
+  padding: 7px 10px;
+  margin-right: 5px;
+}
+
+.delete-btn {
+  background: #dc4655;
+  padding: 7px 10px;
+}
+
+.empty {
+  text-align: center;
+  padding: 30px;
+  color: #718096;
+}
+
+.error {
+  color: #b42332;
+  background: #ffe8eb;
+  padding: 12px;
+  border-radius: 7px;
+  margin-bottom: 15px;
+}
+
+@media (max-width: 900px) {
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .navbar {
+    padding: 15px;
+  }
+
+  .nav-user {
+    gap: 8px;
+    font-size: 12px;
+  }
+
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .filters {
+    flex-direction: column;
+  }
+
+  .filters select {
+    max-width: 100%;
+  }
+
+  .stats-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .panel {
+    padding: 15px;
+  }
+}
